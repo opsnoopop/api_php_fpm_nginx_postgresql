@@ -1,0 +1,24 @@
+Running 10s test @ http://172.16.0.11:80
+  2 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   231.94ms   28.74ms 351.93ms   85.15%
+    Req/Sec     2.15k     1.26k    4.36k    52.79%
+  42258 requests in 10.03s, 11.08MB read
+Requests/sec:   4212.12
+Transfer/sec:      1.10MB
+Running 10s test @ http://172.16.0.11:80
+  2 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   235.89ms   29.58ms 322.72ms   79.66%
+    Req/Sec     2.10k   359.49     2.85k    74.75%
+  41508 requests in 10.04s, 10.89MB read
+Requests/sec:   4134.86
+Transfer/sec:      1.08MB
+Running 10s test @ http://172.16.0.11:80
+  2 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   250.48ms   65.71ms 522.00ms   85.50%
+    Req/Sec     2.03k   536.18     2.78k    77.72%
+  39457 requests in 10.08s, 10.35MB read
+Requests/sec:   3914.81
+Transfer/sec:      1.03MB
